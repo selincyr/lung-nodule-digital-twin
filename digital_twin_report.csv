@@ -1,0 +1,2 @@
+mask_file,voxel_count,nodule_volume_mm3,center_z,center_y,center_x
+case001.nii.gz,2103,2103.0,32.0,32.0,32.0

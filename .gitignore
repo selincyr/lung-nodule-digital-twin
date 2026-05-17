@@ -24,3 +24,8 @@ Thumbs.db
 # Environments
 env/
 lungseg/
+venv/
+__pycache__/
+*.pth
+*.nii.gz
+*.tar

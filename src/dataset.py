@@ -18,9 +18,9 @@ class LungDataset(Dataset):
         z, y, x = img.shape
         pz, py, px = self.patch_size
 
-        z1 = np.random.randint(0, z - pz)
-        y1 = np.random.randint(0, y - py)
-        x1 = np.random.randint(0, x - px)
+        z1 = np.random.randint(0,max(1, z - pz+1))
+        y1 = np.random.randint(0,max(1, y - py+1))
+        x1 = np.random.randint(0,max(1, x - px+1))
 
         return (
             img[z1:z1+pz, y1:y1+py, x1:x1+px],
